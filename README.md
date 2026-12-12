@@ -1,5 +1,5 @@
 # LLM-for-Spatial-Time-Series
-A list of Large Language Model (LLM) for Spatial Time Series, including papers, datasets and codes, which aims at summerizing recent studies to improve our corresponding knowledge.
+A list of Large Language Model (LLM) for Spatial Time Series, including papers, datasets and codes, which aims at summarizing recent studies to improve our corresponding knowledge.
 We will continue to update the list of the resources and provide a comprehensive taxonomy in the future.
 ## Taxonomy
 
@@ -11,6 +11,7 @@ We will continue to update the list of the resources and provide a comprehensive
 - [Multi-regional infectious disease transmission forecasting based on graph-structure-enhanced large language model (EpiSTLLM)][[Mathematics 2026]](https://doi.org/10.3390/math14142642)
 - [Harnessing and evaluating the intrinsic extrapolation ability of large language models for vehicle trajectory prediction][[NAACL 2025]](https://aclanthology.org/2025.naacl-long.223/)
 - [Accurate network traffic matrix prediction via LEAD: A large language model-enhanced adapter-based conditional diffusion model][[arXiv 2026]](https://arxiv.org/abs/2601.21437)
+- [Meteorology-driven GPT4AP: A multi-task forecasting LLM for atmospheric air pollution in data-scarce settings][[arXiv 2026]](https://arxiv.org/abs/2603.29974)
 
 #### LLM as Decoder
 - [ST-LLM+: Graph Enhanced Spatio-Temporal Large Language Models for Traffic Prediction][[IEEE TKDE 2025]](https://ieeexplore.ieee.org/document/11005661)[[Code]](https://github.com/kethmih/ST-LLM-Plus)
@@ -28,6 +29,7 @@ We will continue to update the list of the resources and provide a comprehensive
 - [CausalMob: Causal human mobility prediction with LLMs-derived human intentions toward public events][[ACM SIGKDD 2025]](https://dl.acm.org/doi/10.1145/3690624.3709231)[[Code]](https://github.com/YangXiaojie1998/CausalMob)
 - [Clinically interpretable sepsis early warning via LLM-guided simulation of temporal physiological dynamics][[arXiv 2026]](https://arxiv.org/abs/2604.20924)
 - [NeuroNarrator: A generalist EEG-to-text foundation model for clinical interpretation via spectro-spatial grounding and temporal state-space reasoning][[arXiv 2026]](https://arxiv.org/abs/2603.16880)
+- [Causality-aware LLM-enhanced graph representation learning for adaptive power system control (LLM-DP-GRL)][[IEEE TII 2026]](https://doi.org/10.1109/TII.2026.3651250)
 
 #### Dual Branch
 - [NeuroNarrator: A generalist EEG-to-text foundation model for clinical interpretation via spectro-spatial grounding and temporal state-space reasoning][[arXiv 2026]](https://arxiv.org/abs/2603.16880)
@@ -39,15 +41,12 @@ We will continue to update the list of the resources and provide a comprehensive
 - [TAMMs: Change understanding and forecasting in satellite image time series with temporal-aware multimodal models][[ICLR 2026]](https://arxiv.org/abs/2506.18862)
 - [FSTLLM: Spatio-temporal LLM for few shot time series forecasting][[ICML 2025]](https://proceedings.mlr.press/v267/jiang25a.html)[[Code]](https://github.com/JIANGYUE61610306/FSTLLM)
 - [Physics-informed LLM-guided dynamic spatio-temporal graph deep network for short-term wind farm power forecasting (LLXSTG-MST)][[Energy Conversion and Management 2026]](https://www.sciencedirect.com/science/article/pii/S019689042600943X)
-- [STLIB: An information bottleneck-guided LLM-spatiotemporal framework for traffic forecasting (STLIB-Net)][[Knowledge-Based Systems 2026]](https://doi.org/10.1016/j.knosys.2026.116345)
 
 #### LLM as Decoder
+- [TAMMs: Change understanding and forecasting in satellite image time series with temporal-aware multimodal models][[ICLR 2026]](https://arxiv.org/abs/2506.18862)
 - [FSTLLM: Spatio-temporal LLM for few shot time series forecasting][[ICML 2025]](https://proceedings.mlr.press/v267/jiang25a.html)[[Code]](https://github.com/JIANGYUE61610306/FSTLLM)
 - [ST-LINK: Spatially-aware large language models for spatio-temporal forecasting][[CIKM 2025]](https://dl.acm.org/doi/10.1145/3746252.3761085)[[Code]](https://github.com/HyoTaek98/ST_LINK)
 - [NeuroMambaLLM: Dynamic graph learning of fMRI functional connectivity in autistic brains using Mamba and language model reasoning][[arXiv 2026]](https://arxiv.org/abs/2602.13770)
-
-#### Dual Branch
-- [STLIB: An information bottleneck-guided LLM-spatiotemporal framework for traffic forecasting (STLIB-Net)][[Knowledge-Based Systems 2026]](https://doi.org/10.1016/j.knosys.2026.116345)
 
 ### Parallel
 
@@ -58,6 +57,8 @@ We will continue to update the list of the resources and provide a comprehensive
 - [LITE: Modeling environmental ecosystems with multimodal large language models][[COLM 2024]](https://proceedings.colm.cc/paper_files/paper/2024/hash/f37347375d8b54e3203e5d24aeb6c58c-Abstract-Conference.html)[[Code]](https://github.com/hrlics/LITE)
 - [TIDES: Traffic Intelligence With DeepSeek-Enhanced Spatial–Temporal Prediction][[IEEE JSAC 2026]](https://doi.org/10.1109/JSAC.2025.3643397)
 - [TrajCogn: Leveraging LLMs for cognizing movement patterns and travel purposes from trajectories][[IJCAI 2025]](https://doi.org/10.24963/ijcai.2025/411)
+- [STLIB: An information bottleneck-guided LLM-spatiotemporal framework for traffic forecasting (STLIB-Net)][[Knowledge-Based Systems 2026]](https://doi.org/10.1016/j.knosys.2026.116345)
+- [OKG-LLM: Aligning ocean knowledge graph with observation data via LLMs for global sea surface temperature prediction][[IEEE TKDE 2026]](https://doi.org/10.1109/TKDE.2026.3674110)[[Code]](https://github.com/Neoyanghc/OKGLLM)
 
 #### LLM as Decoder
 - [STD-PLM: Understanding Both Spatial and Temporal Properties of Spatial-Temporal Data with PLM][[AAAI 2025]](https://ojs.aaai.org/index.php/AAAI/article/view/33286)[[Code]](https://github.com/Hyheng/STD-PLM)
@@ -68,9 +69,8 @@ We will continue to update the list of the resources and provide a comprehensive
 - [Spatio-temporal LLM: Reasoning about environments and actions (STLLM-3D / STLLM-Aligner)][[ICML 2026]](https://proceedings.mlr.press/v306/zheng26s.html)[[Code]](https://github.com/zoezheng126/Spatio-Temporal-LLM)
 - [LLM4DyG: Can large language models solve spatial-temporal problems on dynamic graphs?][[ACM SIGKDD 2024]](https://dl.acm.org/doi/10.1145/3637528.3671709)[[Code]](https://github.com/wondergo2017/LLM4DyG)
 - [CLLMate: A multimodal benchmark for weather and climate events forecasting][[EMNLP 2025]](https://aclanthology.org/2025.emnlp-main.886/)[[Code]](https://github.com/hobolee/CLLMate)
-- [MASH-VLM: Mitigating Action-Scene Hallucination in Video-LLMs through Disentangled Spatial-Temporal Representations][[CVPR 2025]](https://doi.org/10.1109/CVPR52734.2025.01283)[[Code]](https://github.com/LGAI-Research/MASH-VLM)
 - [STS-MambaGPT: A two-stage spatio-temporal synchronized framework with graph attention and state-space modeling for wind speed and photovoltaic power forecasting][[Int. J. Electr. Power Energy Syst. 2026]](https://doi.org/10.1016/j.ijepes.2026.112098)
-- [STCA-LLM: Spatial-Temporal Cross-Attention Large Language Model for Wind Speed Forecasting][[IEEE IoT-J 2025]](https://doi.org/10.1109/JIOT.2025.3599836)
+- [STCA-LLM: Spatial-Temporal Cross-Attention Large Language Model for Wind Speed Forecasting][[IEEE IoT-J 2025]](https://doi.org/10.1109/JIOT.2025.3599836)[[Code]](https://github.com/Justinzzcj/STCA-LLM)
 - [TPLLM: A traffic prediction framework based on pretrained large language models][[Applied Soft Computing 2025]](https://doi.org/10.1016/j.asoc.2025.113840)
 - [Spatial-temporal large language model for traffic prediction (ST-LLM)][[IEEE MDM 2024]](https://doi.org/10.1109/MDM61037.2024.00025)[[Code]](https://github.com/ChenxiLiu-HNU/ST-LLM)
 - [M2WLLM: Multi-modal multi-task ultra-short-term wind power prediction algorithm based on large language model][[Information Fusion 2026]](https://doi.org/10.1016/j.inffus.2025.103541)
@@ -89,7 +89,8 @@ We will continue to update the list of the resources and provide a comprehensive
 - [Emergency events traffic flow forecasting using text-prompt-guided multimodal large language models (TPGM-LLM)][[IEEE TITS 2026]](https://doi.org/10.1109/TITS.2026.3672914)[[Code]](https://github.com/luyaxuan/TPGM-LLM)
 
 #### Dual Branch
-- [OKG-LLM: Aligning ocean knowledge graph with observation data via LLMs for global sea surface temperature prediction][[IEEE TKDE 2026]](https://github.com/Neoyanghc/OKGLLM)[[Code]](https://github.com/Neoyanghc/OKGLLM)
+- [STLIB: An information bottleneck-guided LLM-spatiotemporal framework for traffic forecasting (STLIB-Net)][[Knowledge-Based Systems 2026]](https://doi.org/10.1016/j.knosys.2026.116345)
+- [OKG-LLM: Aligning ocean knowledge graph with observation data via LLMs for global sea surface temperature prediction][[IEEE TKDE 2026]](https://doi.org/10.1109/TKDE.2026.3674110)[[Code]](https://github.com/Neoyanghc/OKGLLM)
 - [K-Link: Knowledge-Link Graph from LLMs for Enhanced Representation Learning in Multivariate Time-Series Data][[arXiv 2024]](https://arxiv.org/abs/2403.03645)
 - [LITE: Modeling environmental ecosystems with multimodal large language models][[COLM 2024]](https://proceedings.colm.cc/paper_files/paper/2024/hash/f37347375d8b54e3203e5d24aeb6c58c-Abstract-Conference.html)[[Code]](https://github.com/hrlics/LITE)
 
