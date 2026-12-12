@@ -6,11 +6,11 @@ This repository accompanies the survey ***Large Language Models for Spatial Time
 
 ## 📑 Table of Contents
 
-- [Taxonomy & Papers (54)](#taxonomy)
-  - [1. Serial Paradigm (18)](#1-serial)
-  - [2. Interleaving Paradigm (6)](#2-interleaving)
-  - [3. Parallel Paradigm (30)](#3-parallel)
-- [Benchmark Datasets (23)](#datasets)
+- [Taxonomy & Papers](#taxonomy)
+  - [1. Serial Paradigm](#1-serial)
+  - [2. Interleaving Paradigm](#2-interleaving)
+  - [3. Parallel Paradigm](#3-parallel)
+- [Benchmark Datasets](#datasets)
 - [Citation & Contributing](#citation--contributing)
 
 ---
