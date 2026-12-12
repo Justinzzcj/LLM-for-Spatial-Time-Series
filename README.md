@@ -6,12 +6,18 @@ This repository accompanies the survey ***Large Language Models for Spatial Time
 
 ## 📑 Table of Contents
 
+- [Citation & Contributing](#citation--contributing)
 - [Taxonomy & Papers](#taxonomy)
   - [1. Serial Paradigm](#1-serial)
   - [2. Interleaving Paradigm](#2-interleaving)
   - [3. Parallel Paradigm](#3-parallel)
 - [Benchmark Datasets](#datasets)
-- [Citation & Contributing](#citation--contributing)
+
+---
+
+## Citation & Contributing
+
+We continually maintain this repository to track emerging research on **LLMs for Spatial Time Series**. Contributions of newly published papers, open-source code links, or benchmark datasets are warmly welcome via **Issues** or **Pull Requests**.
 
 ---
 
@@ -260,9 +266,3 @@ This repository accompanies the survey ***Large Language Models for Spatial Time
 | **Healthcare** | Multi-channel physiological & brain sensor graphs | [ISRUC-Sleep (ISRUC-S3)](https://sleeptight.isr.uc.pt/) · [UCI-HAR](https://archive.ics.uci.edu/dataset/240/human%2Bactivity%2Brecognition%2Busing%2Bsmartphones) |
 | **Remote Sensing** | Multi-temporal satellite imagery sequences | [fMoW](https://github.com/fMoW/dataset) · [DVL-Suite (DVL-Instruct / DVL-Bench)](https://github.com/weihao1115/dynamicvl#data-setup) |
 | **Social Networks** | Dynamic user interaction & communication graphs | [Enron](https://www.cs.cmu.edu/~enron/) |
-
----
-
-## Citation & Contributing
-
-We continually maintain this repository to track emerging research on **LLMs for Spatial Time Series**. Contributions of newly published papers, open-source code links, or benchmark datasets are warmly welcome via **Issues** or **Pull Requests**.
