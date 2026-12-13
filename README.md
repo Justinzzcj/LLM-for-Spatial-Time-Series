@@ -1,6 +1,6 @@
 # Large Language Models for Spatial Time Series: A Survey
 
-![55 papers](https://img.shields.io/badge/Papers-55-2563eb) ![23 datasets](https://img.shields.io/badge/Datasets-23-15803d) ![3 STRL paradigms](https://img.shields.io/badge/STRL_paradigms-3-c65d12) ![4 LLM roles](https://img.shields.io/badge/LLM_roles-4-7c3aed) ![Updated Dec 2026](https://img.shields.io/badge/Updated-Dec_2026-475569)
+![56 papers](https://img.shields.io/badge/Papers-56-2563eb) ![23 datasets](https://img.shields.io/badge/Datasets-23-15803d) ![3 STRL paradigms](https://img.shields.io/badge/STRL_paradigms-3-c65d12) ![4 LLM roles](https://img.shields.io/badge/LLM_roles-4-7c3aed) ![Updated Dec 2026](https://img.shields.io/badge/Updated-Dec_2026-475569)
 
 This repository accompanies the survey ***Large Language Models for Spatial Time Series: A Survey***. It curates representative papers, open-source implementations, and benchmark datasets at the intersection of **Large Language Models (LLMs)** and **Spatial-Temporal Representation Learning (STRL)**.
 
@@ -38,6 +38,9 @@ We continually maintain this repository to track emerging research on **LLMs for
 - **LEAD** — Accurate network traffic matrix prediction via LEAD: A large language model-enhanced adapter-based conditional diffusion model.<br>
   `arXiv 2026` · [Paper](https://arxiv.org/abs/2601.21437)
 
+- **LagLLM** — LLM-empowered lead–lag dependency learning for spatial-temporal time series forecasting.<br>
+  `ICML 2026` · [Paper](https://proceedings.mlr.press/v306/wu26ci.html) · [Code](https://github.com/w2obin/LagLLM-2026)
+
 - **LLMGeovec** — Geolocation representation from large language models are generic enhancers for spatio-temporal learning.<br>
   `AAAI 2025` · [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/33879) · Also in paradigm: `Parallel`
 
@@ -51,6 +54,9 @@ We continually maintain this repository to track emerging research on **LLMs for
 
 - **Delta-LLaVA** — Decoding the Delta: Unifying remote sensing change detection and understanding with multimodal large language models.<br>
   `arXiv 2026` · [Paper](https://arxiv.org/abs/2604.14044)
+
+- **LagLLM** — LLM-empowered lead–lag dependency learning for spatial-temporal time series forecasting.<br>
+  `ICML 2026` · [Paper](https://proceedings.mlr.press/v306/wu26ci.html) · [Code](https://github.com/w2obin/LagLLM-2026)
 
 - **LLM-UTP** — A scalable and generic framework for city-wide traffic prediction with large language model.<br>
   `Nature Communications 2026` · [Paper](https://www.nature.com/articles/s41467-026-73610-2) · [Code](https://zenodo.org/records/19503648)
