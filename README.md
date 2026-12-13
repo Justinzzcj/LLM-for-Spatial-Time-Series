@@ -159,8 +159,8 @@ We continually maintain this repository to track emerging research on **LLMs for
 - **TrajCogn** — Leveraging LLMs for cognizing movement patterns and travel purposes from trajectories.<br>
   `IJCAI 2025` · [Paper](https://doi.org/10.24963/ijcai.2025/411)
 
-- **LITE** — Modeling environmental ecosystems with multimodal large language models.<br>
-  `COLM 2024` · [Paper](https://proceedings.colm.cc/paper_files/paper/2024/hash/f37347375d8b54e3203e5d24aeb6c58c-Abstract-Conference.html) · [Code](https://github.com/hrlics/LITE)
+- **LITE** — Modeling Environmental Ecosystems with Multimodal Large Language Models.<br>
+  `COLM 2024` · [Paper](https://proceedings.colm.cc/paper_files/paper/2024/hash/f37347375d8b54e3203e5d24aeb6c58c-Abstract-Conference.html) · [Code](https://github.com/hrlics/LITE) · `Environment`
 
 #### 🔹 Internal — LLM as Decoder
 
@@ -230,6 +230,9 @@ We continually maintain this repository to track emerging research on **LLMs for
 - **STELLM** — Spatio-temporal enhanced pre-trained large language model for wind speed forecasting.<br>
   `Applied Energy 2024` · [Paper](https://www.sciencedirect.com/science/article/pii/S030626192401417X)
 
+- **LITE** — Modeling Environmental Ecosystems with Multimodal Large Language Models.<br>
+  `COLM 2024` · [Paper](https://proceedings.colm.cc/paper_files/paper/2024/hash/f37347375d8b54e3203e5d24aeb6c58c-Abstract-Conference.html) · [Code](https://github.com/hrlics/LITE) · `Environment`
+
 #### 🔸 External — LLM as Data Augmentation
 
 - **TPGM-LLM** — Emergency events traffic flow forecasting using text-prompt-guided multimodal large language models.<br>
@@ -248,9 +251,6 @@ We continually maintain this repository to track emerging research on **LLMs for
 
 - **K-Link** — Knowledge-Link Graph from LLMs for Enhanced Representation Learning in Multivariate Time-Series Data.<br>
   `arXiv 2024` · [Paper](https://arxiv.org/abs/2403.03645)
-
-- **LITE** — Modeling environmental ecosystems with multimodal large language models.<br>
-  `COLM 2024` · [Paper](https://proceedings.colm.cc/paper_files/paper/2024/hash/f37347375d8b54e3203e5d24aeb6c58c-Abstract-Conference.html) · [Code](https://github.com/hrlics/LITE)
 
 ---
 
