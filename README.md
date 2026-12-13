@@ -1,6 +1,6 @@
 # Large Language Models for Spatial Time Series: A Survey
 
-![54 papers](https://img.shields.io/badge/Papers-54-2563eb) ![23 datasets](https://img.shields.io/badge/Datasets-23-15803d) ![3 STRL paradigms](https://img.shields.io/badge/STRL_paradigms-3-c65d12) ![4 LLM roles](https://img.shields.io/badge/LLM_roles-4-7c3aed) ![Updated Dec 2026](https://img.shields.io/badge/Updated-Dec_2026-475569)
+![55 papers](https://img.shields.io/badge/Papers-55-2563eb) ![23 datasets](https://img.shields.io/badge/Datasets-23-15803d) ![3 STRL paradigms](https://img.shields.io/badge/STRL_paradigms-3-c65d12) ![4 LLM roles](https://img.shields.io/badge/LLM_roles-4-7c3aed) ![Updated Dec 2026](https://img.shields.io/badge/Updated-Dec_2026-475569)
 
 This repository accompanies the survey ***Large Language Models for Spatial Time Series: A Survey***. It curates representative papers, open-source implementations, and benchmark datasets at the intersection of **Large Language Models (LLMs)** and **Spatial-Temporal Representation Learning (STRL)**.
 
@@ -152,6 +152,9 @@ We continually maintain this repository to track emerging research on **LLMs for
 
 - **STLIB-Net** — STLIB: An information bottleneck-guided LLM-spatiotemporal framework for traffic forecasting.<br>
   `Knowledge-Based Systems 2026` · [Paper](https://doi.org/10.1016/j.knosys.2026.116345)
+
+- **LLM4HRS** — LLM-Based Spatiotemporal Imputation Model for Highly Sparse Remote Sensing Data.<br>
+  `IEEE TGRS 2025` · [Paper](https://doi.org/10.1109/TGRS.2025.3555634) · [Code](https://github.com/ssyuwang/LLM4HRS-master)
 
 - **GLALLM** — Adapting LLMs for spatio-temporal wind speed forecasting via global-local aware modeling.<br>
   `Knowledge-Based Systems 2025` · [Paper](https://www.sciencedirect.com/science/article/pii/S0950705125007853)
